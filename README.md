@@ -112,4 +112,46 @@ The dataset consists of multiple sheets, including:
 
 ---
 
-## 📁 Project Structure
+---
+
+## 🚀 How to Use
+
+1. Open the Excel file  
+2. Navigate between sheets:
+   - Raw Data  
+   - Cleaned Data  
+   - Region Mapping  
+   - Analysis  
+3. Explore charts and insights  
+
+---
+
+## 📈 Results & Interpretation
+
+The project demonstrates how Excel can transform raw operational data into actionable insights. It highlights delivery performance, customer distribution, and geographic trends to support better decision-making.
+
+---
+
+## 📌 Future Improvements
+
+- Build an interactive Power BI dashboard  
+- Add delivery time analysis  
+- Apply predictive analytics  
+- Automate preprocessing using Python  
+
+---
+
+## 👤 Author
+
+**Ahmed Ashraf**
+
+Economics Graduate | Data Analyst | Auditor  
+Focus: Data Analysis, Risk, Operations  
+
+🔗 https://www.linkedin.com/in/ahmed-ashraf-43a0a6215  
+
+---
+
+## ⭐ If you found this useful
+
+Give this repo a ⭐ and feel free to connect!
